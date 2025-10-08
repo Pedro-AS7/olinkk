@@ -1,0 +1,21 @@
+{
+  "projects": {
+    "default": "olinkk"
+  },
+  "targets": {
+    "olinkk": {
+      "hosting": {
+        "redirector": [
+          "olinkk-redirector"
+        ],
+        "app": [
+          "olinkk"
+        ],
+        "olinkk-redirector": [
+          "olinkk-redirector.web.app"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
